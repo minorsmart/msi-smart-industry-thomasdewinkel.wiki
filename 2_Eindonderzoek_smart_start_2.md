@@ -108,7 +108,7 @@ Om antwoord te geven op de vraag is het dus van belang dat de stakeholder contin
 
 Op basis van de vorige vraag is antwoord gegeven hoe je de stakeholder bij je doelen betrekt. In dit gedeelte wordt gekeken naar hoe die feedback gekregen kan worden. 
 
-Volgens de volgende bron worden de meest belangrijke feedbackpunten genoemd. ([Staff, T](https://twproject.com/blog/important-feedback-project-receive/)
+Volgens de volgende bron worden de meest belangrijke feedbackpunten genoemd. ([Staff, 26 juli 2020](https://twproject.com/blog/important-feedback-project-receive/)
 
 ##### 1 - Gestructureerde aanpak
 
@@ -147,7 +147,7 @@ Als laatste is het hebben van hetzelfde beeld van het project heel belangrijk. D
 * Zijn de verwachte resultaten van het project duidelijk?
 * Is het voor elk teamlid duidelijk hoe het team de gewenste doelen moet halen?
 
-Vervolgens wordt volgens de bron benoemd hoe dat feedback proces te werk gaat. Daarvoor worden een aantal tips gegeven. ([Staff, T](https://twproject.com/blog/important-feedback-project-receive/)
+Vervolgens wordt volgens de bron benoemd hoe dat feedback proces te werk gaat. Daarvoor worden een aantal tips gegeven. ([Staff, 26 juli 2020](https://twproject.com/blog/important-feedback-project-receive/)
 
 ##### 1 - Feedback doel
 
