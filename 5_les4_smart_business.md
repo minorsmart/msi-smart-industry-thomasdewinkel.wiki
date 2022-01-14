@@ -10,7 +10,7 @@ Voor deze les moesten wij gaan kijken aan de hand van een enquete wat onze visie
 4. SCORE OP GROEN: 12
 5. SCORE OP WIT: 26
 
-De gehele resultaten kun je [hier](https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_business/les4_smart_business/les4_smart_business_kleurentest.pdf) inzien.
+De gehele resultaten kun je [hier](https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_business/les4_smart_business/les4_smart_business_kleurentest.pdf) inzien.
 
 Ik kan mijzelf het meest vinden in een mix van geel, blauw en wit. Dit heeft te maken met de volgende dingen:
 
@@ -27,6 +27,6 @@ Ik kan mijzelf het meest vinden in een mix van geel, blauw en wit. Dit heeft te 
 
 Tijdens deze workshop deelde Paul Kalis zijn kennis met ons over verandering binnen organisaties. Hierbij moesten wij het TOM model invullen. In de afbeelding is het resultaat te zien. 
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_business/les4_smart_business/les4_smart_business_schema.jpeg" alt="drawing" width="800" height="500" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_business/les4_smart_business/les4_smart_business_schema.jpeg" alt="drawing" width="800" height="500" />
 
 
