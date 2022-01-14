@@ -1,5 +1,5 @@
 <ul>
-  <li><a href="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/wiki/wiki/wiki">Home</a>
+  <li><a href="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/wiki">Home</a>
     <ul>
        <h5>Voorwerk</h5>
        <ul>
