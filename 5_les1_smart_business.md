@@ -4,7 +4,7 @@ _Voor de eerste les van smart business is het de bedoeling dat je een beeld krij
 
 Allereerst zijn wij klassikaal begonnen met het onderverdelen van groepen op basis van de hoofdopleiding. Vervolgens is ieder groepje gaan kijken naar wat zij kunnen geven en wat zij willenkrijgen tijdens de minor. Daarbij zat ik in de groep van ICT. Daarbij is het volgende resultaat naar voren gekomen:
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_business/les1_smart_business/les1_smart_business_it.jpeg" alt="drawing" width="900" height="500" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_business/les1_smart_business/les1_smart_business_it.jpeg" width="900" height="500" />
 
 Ten slotte zijn de resultaten van ieder groepje klassikaal gepresenteerd en besproken zodat iedereen weet van elkaar waarvoor die benaderbaar is en waarvoor die benaderd kan worden.
 
@@ -12,7 +12,7 @@ Ten slotte zijn de resultaten van ieder groepje klassikaal gepresenteerd en besp
 
 Mijn wensen, behoeften en verwachtingen worden hieronder opgeschreven aan de hand van het volgende schema, zie de afbeelding hieronder.
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_business/les1_smart_business/les1_smart_business_customerjobs.jpeg" alt="drawing" width="900" height="500" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_business/les1_smart_business/les1_smart_business_customerjobs.jpeg" alt="drawing" width="900" height="500" />
 
 ## 5.2.1. Customer jobs
 
