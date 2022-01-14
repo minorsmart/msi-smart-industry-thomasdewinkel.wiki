@@ -6,7 +6,7 @@ _Voor de vierde les van smart start is het de bedoeling dat je de onderzoeksmeth
 
 Afgelopen week had ik een afspraak bij de huisarts. Daar zag ik de volgende poster: 
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_start/huisarts.jpeg" alt="drawing" width="800" height="500" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_start/huisarts.jpeg" alt="drawing" width="800" height="500" />
 
 Dit is ook een situatie wat ik niet handig vond aangezien je hierbij de data deelt met verschillende partijen. Naar mijn mening is dat hetzelfde als dat je de inhoud van een kluis deelt terwijl dat je beter de sleutel kan delen, want als de inhoud van de kluis verloren gaat dan ben je alles kwijt, maar als je de sleutel kwijt raakt dan ben je alleen die verbinding (sleutel) kwijt. De oplossing van het probleem wat in de vorige lessen is geschetst moet dus ondersteunen dat je alleen verbindingen (sleutels) deelt en nooit de data. Binnen die app moet je dan aangeven dat je huisarts de gegevens mag bekijken en als dat nodig is de huisartsenpost. Je kan dus ook na de afspraak meteen de verbinding (sleutel) weggooien/afbreken.
 
