@@ -25,11 +25,11 @@ De klanten van Achmea met een woonhuisverzekering zijn voor de gevolgschade van 
 Net zoals de vorige vraag geldt hier dat schade door brand verzekerd is, ook als dit is gedaan door iemand die niet gediplomeerd is. Wanneer schade gemeld wordt dan wordt door een expert vastgesteld wie verantwoordelijk was voor de schade. De schade wordt verhaald bij degene die verantwoordelijk was voor de installatie. Richtlijnen zijn de polisvoorwaarden, zie de afbeeldingen hieronder.
 
 <kbd>
-<img src="https://github.com/thomasdewinkel/HomeCube/blob/master/hoofdfase/polisvoorwaarden_1.png" alt="Polis" width="527" height="285" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_project/hoofdfase/polisvoorwaarden_1.png" alt="Polis" width="527" height="285" />
 </kbd>
 <br><br>
 <kbd>
-<img src="https://github.com/thomasdewinkel/HomeCube/blob/master/hoofdfase/polisvoorwaarden_2.png" alt="Polis" width="527" height="285" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_project/hoofdfase/polisvoorwaarden_2.png" alt="Polis" width="527" height="285" />
 </kbd>
 
 ### Merken jullie dat er sinds de laatste jaren een stijging is in het aantal claims in schademeldingen in de meterkast en hebben jullie zelf een idee waar dit aan zou kunnen liggen?
