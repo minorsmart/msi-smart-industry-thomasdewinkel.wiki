@@ -1,4 +1,4 @@
-_Voor de vierde les van smart start is het de bedoeling dat je de onderzoeksmethodes verder uitwerkt zodat je in de volgende weken het onderzoek kan uitvoeren. Daarnaast zijn hier ook een aantal nieuwe inzichten omtrent data gebruik gekomen. Dit komt vanwege situaties die zijn voorgevallen._
+_Voor de vierde les van smart start is het de bedoeling dat je de onderzoeksmethodes verder uitwerkt zodat je in de volgende weken het onderzoek kan uitvoeren (dit is aangevuld in les 3). Daarnaast zijn hier ook een aantal nieuwe inzichten omtrent data gebruik gekomen. Dit komt vanwege situaties die zijn voorgevallen._
 
 # 4.1. Toevoeging op les 3
 
