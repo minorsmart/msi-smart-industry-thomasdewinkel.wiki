@@ -11,8 +11,8 @@ Tijdens deze opdracht ben ik verder gegaan met de opstelling van de eerste les. 
 5. Relay
 6. Klik aan klik uit stekker
 
-Hieronder is te zien hoe de opstelling eruitziet. Via deze [link](https://github.com/thomasdewinkel/smart_Industry/tree/main/smart_technology/PlatformIO/Projects/Smart_technology_les_2/src) kun je bij de geschreven code komen.
+Hieronder is te zien hoe de opstelling eruitziet. Via deze [link](https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/tree/master/smart_technology/PlatformIO/Projects/Smart_technology_les_2/src) kun je bij de geschreven code komen.
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_technology/les2_smart_technology/les2_smart_technology_opstelling.jpeg" alt="drawing" width="289" height="441" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_technology/les2_smart_technology/les2_smart_technology_opstelling.jpeg" alt="drawing" width="289" height="441" />
 
 
