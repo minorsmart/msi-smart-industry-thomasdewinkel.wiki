@@ -3,7 +3,7 @@
     <ul>
        <h5>Voorwerk</h5>
        <ul>
-          <li><a href="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/wiki/wiki/1_Voorwerk">Voorwerk deel 1</a></li>
+          <li><a href="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/wiki/1_Voorwerk">Voorwerk deel 1</a></li>
        </ul>
     </ul>
     <ul>
