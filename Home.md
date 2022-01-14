@@ -1,1 +1,9 @@
-Welcome to the msi-smart-industry-thomasdewinkel wiki!
+**Welcome op mijn smart_Industry pagina.**
+
+**Op deze wiki staat mijn documentatie, hieronder vallen de lesdocumenten en mijn [smart journey](https://github.com/thomasdewinkel/smart_Industry/wiki/6_Smart-journey). De smart journey is mijn wegwijzer door de lesstof van de minor smart industry. Hierin wordt vermeld wat ik heb geleerd tijdens de les, tot welke inzichten ik ben gekomen en hoe ik die inzichten meeneem en kan inzetten mijn verdere loopbaan.**
+
+**Voor het verloop van het tweede gedeelte van de minor kun je kijken op het projectgedeelte [pagina](https://github.com/thomasdewinkel/smart_Industry/wiki/6_Smart-project).**
+
+**Er is ook een dashboard waarmee je vanaf de competenties bij mijn werk kan komen (links werken nog niet).**
+
+**Deze kun je openen door op de volgende [link](https://thomasdewinkel.github.io/smart_Industry/) te klikken.**
