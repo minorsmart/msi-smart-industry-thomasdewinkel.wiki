@@ -6,7 +6,7 @@ _Voor de eerste les van smart start is het de bedoeling dat je van een aantal ge
 
 Het eerste onderwerp is gekozen aangezien wij tijdens de les zijn gevormd tot een club. Hierbij hebben wij de verschillende introfilmpjes die iedereen had gekregen met elkaar besproken en zijn wij tot een gemeenschappelijk idee gekomen, dit idee wordt hieronder uitgelegd. Hieronder is het bord te zien waarop wij ons idee hadden gebrainstormd. 
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_start/introductieles.jpeg" alt="drawing" width="900" height="500" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_start/introductieles.jpeg" alt="drawing" width="900" height="500" />
 
 Het idee user-centered innovation is een door ons bedacht plan wat het voor (ontwikkelings)bedrijven in de smart industry mogelijk moet maken om te schakelen van het huidige shareholder kapitalistisch systeem tot het nieuwe stakeholder kapitalistisch systeem. In het stakeholder kapitalisme staat de stakeholder (de klant) op 1 en niet de aandeelhouder zoals in shareholder kapitalisme wel het geval is. Op het bord hebben wij punten opgeschreven die van belang zijn voor stakeholder kapitalisme.
 
