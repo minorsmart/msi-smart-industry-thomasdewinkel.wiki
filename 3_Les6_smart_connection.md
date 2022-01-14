@@ -6,9 +6,9 @@ Alvorens deze minor had ik al iets in gedachte omtrent machine learning/AI. Mijn
 
 "_Kun je met AI een systeem maken waarmee je de werking van een virus en het immuunsysteem kan testen om te kijken hoe goed je immuun bent voor een bepaald virus. Dit met als doel zodat je inzichtelijk hebt hoe sterk je bent en dat je actie kan ondernemen om je immuunsysteem te verbeteren om dat virus te bestrijden._" 
 
-Deze vraag komt uit mijn [voorwerk](https://github.com/thomasdewinkel/smart_Industry/wiki/1_Voorwerk). Op basis van deze vraag en de les over machine learning/AI ben ik gaan ontwerpen wat ik precies wilde bereiken met deze vraag. Dit is te zien in de afbeelding hieronder. 
+Deze vraag komt uit mijn [voorwerk](https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/wiki/1_Voorwerk). Op basis van deze vraag en de les over machine learning/AI ben ik gaan ontwerpen wat ik precies wilde bereiken met deze vraag. Dit is te zien in de afbeelding hieronder. 
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_connection/les6_smart_connection/les6_smart_connection_ai.jpeg" alt="drawing" width="800" height="500" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_connection/les6_smart_connection/les6_smart_connection_ai.jpeg" alt="drawing" width="800" height="500" />
 
 Het doel van dit idee is dat je hetgeen wat gebeurt met een virus in het echte leven vertaald naar een digitale werking daarvan. Dit houdt in dat je de volgende zaken dus moet gaan onderzoeken:
 
