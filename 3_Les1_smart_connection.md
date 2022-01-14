@@ -4,7 +4,9 @@ _Voor de eerste les van smart connection is het de bedoeling dat je een eerste i
 
 Voor deze opdracht moeten we een pagina bewerken met element inspecteren. In de afbeelding hieronder is te zien wat het eindresultaat is geworden. Hier is gekozen om een transfermarkt voor voetbalspelers om te vormen tot een transfermarkt voor it'ers. 
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_connection/les1_smart_connection/les1_smart_connection_profiel.jpg" alt="drawing" width="900" height="500" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_connection/les1_smart_connection/les1_smart_connection_profiel.jpg" alt="drawing" width="900" height="500" />
+
+De URL staat [hier](https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_connection/les1_smart_connection/profiel.html).
 
 # 3.2. Web-development team
 
