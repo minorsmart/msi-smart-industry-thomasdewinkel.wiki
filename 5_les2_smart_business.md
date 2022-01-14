@@ -17,13 +17,13 @@ Tijdens deze les hadden wij ook een gastspreker, Geert Rensen van Be Informed. G
 
 In de afbeelding hieronder is te zien hoe wij aan het brainstormen zijn over het business model canvas.
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_business/les2_smart_business/les2_smart_business_group.jpeg" alt="drawing" width="900" height="500" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_business/les2_smart_business/les2_smart_business_group.jpeg" alt="drawing" width="900" height="500" />
 
 ## 5.2.2. Huidige business model canvas
 
 In de afbeelding hieronder is in het rood te zien hoe het huidige model canvas eruitziet. 
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_business/les2_smart_business/les2_smart_business_bmc.jpeg" alt="drawing" width="900" height="500" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_business/les2_smart_business/les2_smart_business_bmc.jpeg" alt="drawing" width="900" height="500" />
 
 **Belangrijkste partners**<br>
 
@@ -77,7 +77,7 @@ Ons idee is een kastje in de auto die in relatie met sensoren het rijgedrag van 
 
 In de afbeelding is ons idee op papier te zien.
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_business/les2_smart_business/les2_smart_business_idea.jpeg" alt="drawing" width="900" height="700" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_business/les2_smart_business/les2_smart_business_idea.jpeg" alt="drawing" width="900" height="700" />
 
 In de afbeelding hieronder is in het groen te zien wat dit betekend voor het business model canvas.
 
@@ -128,11 +128,11 @@ AXA verdient zijn geld nu door het ontvangen van klantspecifieke premies.
 
 ## 5.2.4. Business case
 
-Hieronder wordt aan de hand van de gegevens van de data uit het excel bestand de business case gevormd. [De data](https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_business/les2_smart_business/les2_smart_business_data.ods)
+Hieronder wordt aan de hand van de gegevens van de data uit het excel bestand de business case gevormd. [De data](https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_business/les2_smart_business/les2_smart_business_data.ods)
 
 In de afbeelding hieronder is te zien wat de gegevens zijn.
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_business/les2_smart_business/les2_smart_business_data.jpg" alt="drawing" width="900" height="500" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_business/les2_smart_business/les2_smart_business_data.jpg" alt="drawing" width="900" height="500" />
 
 **De aansluiting op de bedrijfsdoelstellingen**
 
@@ -165,5 +165,5 @@ Dit is een onbekend gegeven.
 
 In de afbeelding hieronder is te zien dat over het nieuwe jaar een verlies verwacht wordt aangezien de kastjes aangekocht moeten worden. Over het jaar daarop is te zien dat de kosten van de kastjes weg zijn en dat er dus meer winst gemaakt wordt aangezien het aantal claims ook daalt. 
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_business/les2_smart_business/les2_smart_business_data.jpg" alt="drawing" width="900" height="500" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_business/les2_smart_business/les2_smart_business_data.jpg" alt="drawing" width="900" height="500" />
 
