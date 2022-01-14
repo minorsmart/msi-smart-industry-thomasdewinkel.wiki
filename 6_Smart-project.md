@@ -4,7 +4,7 @@ _Hieronder wordt genoteerd per iteratie/fase wat voor iedere iteratie/fase centr
 
 Tijdens de workshop van smart business moesten wij al ter voorbereiding een business model canvas maken van het bedrijf. Deze is te zien in de afbeelding hieronder.
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_project/voorfase/smart_project_bmc.jpeg" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_project/voorfase/smart_project_bmc.jpeg" />
 
 # Onze opdracht 
 
@@ -42,7 +42,7 @@ Tijdens de kookcursus moest iedereen eerst een presentatie houden over ieder zij
 
 Ik werd zelf ingedeeld in de groep voor het voorgerecht. Het was onze taak om met de verkregen producten een gerecht te bedenken. Daarbij heb ik zelf de kennis die ik al had van bepaalde gerechten met de groep gedeeld. Zelf maakte ik vroeger vaak apple crumble. Op basis van die kennis hebben we ervoor gekozen om een crumble te maken met ananas, aangezien dat ook goed ging volgens de chef kok. Daarnaast hadden wij ook nog gekozen om ijs te maken met de diepvriesvruchten die wij hadden. Een deel ging vervolgens aan de gang met het maken van de crumble en een deel ging aan de gang met het maken van het ijs, ik ging aan de gang met de crumble. Hieronder is te zien wat onze groep was.
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_project/voorfase/smart_project_koken.jpg" alt="drawing" width="612" height="459" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_project/voorfase/smart_project_koken.jpg" alt="drawing" width="612" height="459" />
 
 Verbeterpunten op basis van deze dag voor ons waren: 
 
@@ -63,7 +63,7 @@ De andere teams konden beter duidelijk maken op een A4 wie wat had gedaan, welke
 
 In de tweede week zijn tijdens het gesprek in Doetinchem de deelvragen voorgelegd. Het was onze taak om te laten zien wat wij zelf bedacht hadden en om meer duidelijkheid over de deelvragen te scheppen. Pieter Hoenderken heeft ons toen wat meer uitgelegd (contextinformatie over de opdracht), omdat de deelvragen niet allemaal goed waren. Daarbij heeft hij het volgende plaatje met ons gedeeld om het beter uit te leggen:
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_project/voorfase/smart_project_huis.png" alt="drawing" width="800" height="500" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_project/voorfase/smart_project_huis.png" alt="drawing" width="800" height="500" />
 
 Met de uitleg die Pieter Hoenderken ons gaf zijn wij verder gaan verbeteren en verder gaan schrijven aan het plan van aanpak. Hierbij was het mijn taak om de aanleiding weer aan te passen. 
 
@@ -71,7 +71,7 @@ Het resultaat was dat wij na het verbeteren van het plan van aanpak de finale ve
 
 Verder in die week stond ook de intervisie centraal. Daar is gereflecteerd op de kookworkshop. Hoe de workshop ging staat in de beschrijving van week 1 (zie vorige hoofdstuk). 
 
-Het plan van aanpak is te zien onder deze [link](https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_project/voorfase/smart_project_pva.pdf).
+Het plan van aanpak is te zien onder deze [link](https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_project/voorfase/smart_project_pva.pdf).
 
 # Hoofdfase
 
@@ -88,7 +88,7 @@ _"Is het wenselijk dat er een scheiding is van de verantwoordelijkheid bij de me
 
 Het was mijn taak om contact op te nemen met de netbeheerders Liander en Enexis. Aan beide stakeholders heb ik een aantal vragen gesteld in interviewvorm om tot een conclusie te komen voor onze hoofdvraag. 
 
-Het resultaat van de interviews is dat wij tot de conclusie zijn gekomen dat de huidige situatie voor de netbeheerder van belang is aangezien zij op die manier de controle kunnen behouden tot aan de meter. Dit zorgt er helaas voor dat verandering aan het gedeelte van de netbeheerder vrijwel niet mogelijk is aangezien zij die controle hebben en zullen proberen te behouden. Hierdoor kun je voor dat gedeelte ook weinig oplossen. Voor de huizenbezitter is dit op de lange termijn nadelig naar onze mening, omdat je dus voor een duurzame toekomst afhankelijk bent van de netbeheerder. De netbeheerder zal dus ook bepalen hoe zij het net zullen gaan verduurzamen met als gevolg grootschalige oplossingen zoals windparken/zonneparken. Een oplossing hiervoor zou zijn om huishoudens voor zowel het elektrische gedeelte als voor het gasgedeelte volledig los te koppelen van het net. Dit idee is [hier](https://github.com/thomasdewinkel/smart_Industry/wiki/Adviesrapport#de-homecube) verder uitgewerkt.
+Het resultaat van de interviews is dat wij tot de conclusie zijn gekomen dat de huidige situatie voor de netbeheerder van belang is aangezien zij op die manier de controle kunnen behouden tot aan de meter. Dit zorgt er helaas voor dat verandering aan het gedeelte van de netbeheerder vrijwel niet mogelijk is aangezien zij die controle hebben en zullen proberen te behouden. Hierdoor kun je voor dat gedeelte ook weinig oplossen. Voor de huizenbezitter is dit op de lange termijn nadelig naar onze mening, omdat je dus voor een duurzame toekomst afhankelijk bent van de netbeheerder. De netbeheerder zal dus ook bepalen hoe zij het net zullen gaan verduurzamen met als gevolg grootschalige oplossingen zoals windparken/zonneparken. Een oplossing hiervoor zou zijn om huishoudens voor zowel het elektrische gedeelte als voor het gasgedeelte volledig los te koppelen van het net. Dit idee is [hier](https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/wiki/Adviesrapport#de-homecube) verder uitgewerkt.
 
 ## Week 4
 
@@ -103,7 +103,7 @@ Allereerst was het de bedoeling dat wij ons gingen voorstellen. Vervolgens moest
 
 Ik heb deze dag als nuttig ervaren aangezien wij hierdoor een beter idee hebben gekregen van wat wij nou precies willen gaan doen. Daarnaast vond ik ook het provoceren nuttig aangezien je op die manier gaat weerleggen of een opdracht/idee wel nuttig is om te realiseren. Vanuit dat provoceren kun je ook weer discussies krijgen.
 
-Vanuit de creatieve sessie zijn wij verder gegaan met het uitwerken van het idee om huizen los te koppelen van het net. Dit idee is [hier](https://github.com/thomasdewinkel/smart_Industry/wiki/Adviesrapport#de-homecube) verder uitgewerkt.
+Vanuit de creatieve sessie zijn wij verder gegaan met het uitwerken van het idee om huizen los te koppelen van het net. Dit idee is [hier](https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/wiki/Adviesrapport#de-homecube) verder uitgewerkt.
 
 ## Week 5
 
@@ -173,7 +173,7 @@ Ik vond deze les interessant, omdat ik ook denk dat 3d printers een belangrijke 
 |Onderzoek naar lokale energievoorziening|Onderzoek gedaan naar manier om lokaal te voorzien van energie met behulp van zonnepanelen en een batterij.|
 |Intervisie|Teruggeblikt op de minor en gekeken naar wat ik nog moet doen.|
 
-In de achtste week was het de bedoeling dat ik ging kijken naar het lokaal regelen van de energiebehoefte met behulp van zonnepanelen, batterijen en het net. Ik ben verder gaan kijken naar de tweede manier waarbij Lokaal elektriciteit wordt opgewekt met behulp van zonnepanelen voor elektrische apparaten. Aangezien ik in de vorige week wist dat dit rendabel was om te regelen ging ik kijken of ik een systeem kon ontwerpen die dit mogelijk maakt. Daarvoor heb ik in het [rapport](https://github.com/thomasdewinkel/HomeCube/wiki/Rapport) een ontwerp toegevoegd waarop te zien is hoe dit is gedaan. Ik heb ervoor gekozen om drie losse systemen van verantwoordelijkheden te kiezen die in combinatie het HomeCube systeem vormen:
+In de achtste week was het de bedoeling dat ik ging kijken naar het lokaal regelen van de energiebehoefte met behulp van zonnepanelen, batterijen en het net. Ik ben verder gaan kijken naar de tweede manier waarbij Lokaal elektriciteit wordt opgewekt met behulp van zonnepanelen voor elektrische apparaten. Aangezien ik in de vorige week wist dat dit rendabel was om te regelen ging ik kijken of ik een systeem kon ontwerpen die dit mogelijk maakt. Daarvoor heb ik in het [rapport](https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/wiki/Adviesrapport) een ontwerp toegevoegd waarop te zien is hoe dit is gedaan. Ik heb ervoor gekozen om drie losse systemen van verantwoordelijkheden te kiezen die in combinatie het HomeCube systeem vormen:
 
 1. Het energieregelsysteem
 2. De aansturing
@@ -187,11 +187,11 @@ Vervolgens hebben wij in die week de intervisie gehad. Daar was het de bedoeling
 
 Mijn belangrijkste doel was het leren omgaan met technische problemen. Voorafgaand had ik al gekeken naar technische problemen aan de hand van actualiteiten die speelden in de samenleving. Ik wilde gaan kijken hoe ik die technische problemen kan gaan aanpakken om tot een mogelijke richting/oplossing te komen. Daarbij zou ik dus veel hebben moeten focussen op het aspect design thinking, een onderwerp dat bij het vak smart business werd gegeven. 
 
-Voor deze dag had ik al voorbereid door op te schrijven wat de stand van zaken is met betrekking tot mijn smart journey. Dit heb ik in de volgende [presentatie](https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_start/Smart_me.odp) gedaan. Daarbij heb ik opgesteld wat mijn belangrijkste doel was voor de minor en of ik daaraan heb gehouden. Allereerst moesten wij daarvoor opschrijven wat de barrières daarvoor waren. De barrières die voor mij belangrijk waren is dat ik veel tijd nodig zou moeten hebben om te werken aan die doelen en dat ik die tijd niet zou hebben. Tijdens het project was dat helaas het geval. Actiepunten die ik had zijn verder opgesteld, allereerst in vage actiepunten maar vervolgens in smart actiepunten. Die actiepunten heb ik meegenomen naar mijn persoonlijke agenda met tussentijdse meetmomenten. 
+Voor deze dag had ik al voorbereid door op te schrijven wat de stand van zaken is met betrekking tot mijn smart journey. Dit heb ik in de volgende [presentatie](https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_start/Smart_me.odp) gedaan. Daarbij heb ik opgesteld wat mijn belangrijkste doel was voor de minor en of ik daaraan heb gehouden. Allereerst moesten wij daarvoor opschrijven wat de barrières daarvoor waren. De barrières die voor mij belangrijk waren is dat ik veel tijd nodig zou moeten hebben om te werken aan die doelen en dat ik die tijd niet zou hebben. Tijdens het project was dat helaas het geval. Actiepunten die ik had zijn verder opgesteld, allereerst in vage actiepunten maar vervolgens in smart actiepunten. Die actiepunten heb ik meegenomen naar mijn persoonlijke agenda met tussentijdse meetmomenten. 
 
 Ik heb verder nog een schema gemaakt om te laten zien hoe ik als persoon het beste kan functioneren met betrekking tot mijn doelen. Hieronder is te zien hoe dat schema eruitziet dat tijdens deze les door mij is gemaakt. 
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_start/swot.png" alt="drawing" width="800" height="500" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_start/swot.png" alt="drawing" width="800" height="500" />
 
 Van dit schema is te leren dat ik slecht functioneer in de huidige situatie met betrekking tot corona. Dit heeft te maken met het feit dat ik een steeds veranderende werksituatie krijg. Elementen die wij tijdens de minor hebben geleerd zoals design thinking werken naar mijn mening dus ook niet in een steeds veranderende werksituatie. Dit werkt naar mijn mening alleen als je routinematig werk doet wat je onafhankelijk kan doen. Het is voor mij nadelig dat ik sterktes heb die alleen goed werken voor door mij fijne gecreëerde werksituaties.
 
@@ -214,7 +214,7 @@ Op vrijdag 24 december is deze situatie met Pieter Bergshoeff in de vorm van een
 
 `Wij hebben gekeken naar de wensen en behoeftes van de stakeholders (netbeheerders, etc.) en waar zij tegenaan lopen - **Empathize**.
 De bevindingen uit de Empathize fase hebben wij geïnterpreteerd en daaruit hebben wij bepaalde patronen herkend. Vanuit daar hebben wij geformuleerd  wat het op te lossen gebruikersprobleem is geweest. Dit is de volgende probleemstelling geworden: Hoe kunnen wij huizenbezitters/hooggebouw lokaal voorzien van energie voor elektrische apparaten - **Define**.
-Wij zijn toen met het idee gekomen dat uit het [rapport](https://github.com/thomasdewinkel/HomeCube/wiki/Rapport#de-oplossing) komt - **Ideate**.`
+Wij zijn toen met het idee gekomen dat uit het [rapport](https://github.com/thomasdewinkel/HomeCube/wiki/Rapport#de-homecube) komt - **Ideate**.`
 
 `Aangezien wij ons dus nu moeten focussen op het onderhoudsgedeelte betekent dat voor ons dat wij in het proces terug zijn gegaan naar de empathize fase en dat wij dus nu in de laatste week gaan kijken naar de behoefte van de stakeholders met betrekking tot het onderhoudsgedeelte. Hiervoor willen wij als dat mogelijk is in een sneltreinvaart met een goed idee komen om te presenteren op de seminar.`
 
@@ -226,9 +226,9 @@ Deze week zo vlak voor de vakantie is dus een vervelende week geweest aangezien 
 
 Verder in de week hebben wij ook nog moeten solderen. In de afbeeldingen hieronder is te zien wat het resultaat hiervan was. 
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_technology/eindstation/pcb_solderen.jpeg" alt="drawing" width="756" height="1008" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_technology/eindstation/pcb_solderen.jpeg" alt="drawing" width="756" height="1008" />
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_technology/eindstation/pcb_resultaat.jpeg" alt="drawing" width="567" height="1008" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_technology/eindstation/pcb_resultaat.jpeg" alt="drawing" width="567" height="1008" />
 
 Van het solderen heb ik geleerd dat het belangrijk is dat je vooraf al goed helder hebt waar alles moet staan en dat je al in je ontwerp rekening houdt met de plek die je aan items op je PCB toewijst. Het is namelijk belangrijk dat items niet elkaar in de weg staan. Bij mij is het zo dat de kabel en de RF-transmitter elkaar in de weg staan, vooraf is hier niet goed naar gekeken namelijk. Dit kwam naar mijn mening deels ook door onwetendheid. 
 
@@ -243,11 +243,11 @@ In de tiende week was het de bedoeling dat wij gingen kijken naar manieren voor 
 
 Verder in die week hadden wij de laatste les 3d printen. Daarbij moesten wij zelfstandig ons doosje gaan ontwerpen. In de afbeelding hieronder is te zien hoe ik daar mee bezig ben.
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_technology/eindstation/doosje_ontwerp.jpeg" alt="drawing" width="756" height="1008" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_technology/eindstation/doosje_ontwerp.jpeg" alt="drawing" width="756" height="1008" />
 
 Hieronder is het uiteindelijke doosje te zien.
 
-<img src="https://github.com/thomasdewinkel/smart_Industry/blob/main/smart_technology/eindstation/doosje_eind.jpeg" alt="drawing" width="756" height="1008" />
+<img src="https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/smart_technology/eindstation/doosje_eind.jpeg" alt="drawing" width="756" height="1008" />
 
 ## Week 11
 
@@ -257,7 +257,7 @@ In de laatste week heb ik besloten om een alternatief onderzoek uit te voeren vo
 
 ### Plan van aanpak
 
-Over het plan van aanpak ben ik best tevreden. Het werken aan het plan van aanpak liep goed met z'n drieen. Waarbij Mika en ik voor de concrete invulling zorgde, zorgde Max voor het design van het plan van aanpak. Dat waren heldere rollen die wij toen hadden. Dit sloot goed op mekaar aan waardoor wij ook efficiënt konden werken vond ik zelf. Dit waren niet perse vooraf afgesproken rollen, maar dit verliep op een vrij natuurlijke manier. Het enige wat ik minder vond aan het plan van aanpak is dat ons doel en de opdracht hetzelfde zijn, dat is raar. Ik denk dat dat mede heeft geleid tot de situatie van de [week](https://github.com/thomasdewinkel/smart_Industry/wiki/6_Smart-project#week-9) voor de kerstvakantie.
+Over het plan van aanpak ben ik best tevreden. Het werken aan het plan van aanpak liep goed met z'n drieen. Waarbij Mika en ik voor de concrete invulling zorgde, zorgde Max voor het design van het plan van aanpak. Dat waren heldere rollen die wij toen hadden. Dit sloot goed op mekaar aan waardoor wij ook efficiënt konden werken vond ik zelf. Dit waren niet perse vooraf afgesproken rollen, maar dit verliep op een vrij natuurlijke manier. Het enige wat ik minder vond aan het plan van aanpak is dat ons doel en de opdracht hetzelfde zijn, dat is raar. Ik denk dat dat mede heeft geleid tot de situatie van de [week](https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/wiki/6_Smart-project#week-9) voor de kerstvakantie.
 
 ### Feedback
 
