@@ -4,6 +4,8 @@
 
 **Voor het verloop van het tweede gedeelte van de minor kun je kijken op het projectgedeelte [pagina](https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/wiki/6_Smart-project).**
 
+Het officiele rapport kun je via de volgende [link](https://github.com/minorsmart/msi-smart-industry-thomasdewinkel/blob/master/Project-ImpactIOTSolutions.zip) vinden.
+
 **Er is ook een dashboard waarmee je vanaf de competenties bij mijn werk kan komen.**
 
 **Deze kun je openen door op de volgende [link](https://minorsmart.github.io/msi-smart-industry-thomasdewinkel/) te klikken.**
